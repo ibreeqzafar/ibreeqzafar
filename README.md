@@ -1,11 +1,10 @@
 <div align="center">
 
-# Umamah Ibreeq Zafar
+<img src="assets/profile-orbit.svg" alt="3D-style technology orbit for Umamah Ibreeq Zafar" width="100%">
 
-**Software Engineering Undergraduate**  
-UBIT, University of Karachi · Karachi, Pakistan
+<img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=16&duration=3200&pause=950&color=52EFD2&center=true&vCenter=true&width=760&height=42&lines=Software+Engineering+Undergraduate;Building+useful+software+with+strong+fundamentals;C%2B%2B+%7C+Java+%7C+Python+%7C+Web" alt="Animated text: software engineering undergraduate, building useful software, C++, Java, Python and web development">
 
-[Portfolio website](https://ibreeqzafar.github.io/Umamah-Ibreeq-Portfolio/umamahibreeq.html) · [LinkedIn](https://www.linkedin.com/in/umamah-ibreeq-9a2bb63a8/) · [Email](mailto:ibreeq.zafar@gmail.com)
+[Portfolio](https://ibreeqzafar.github.io/Umamah-Ibreeq-Portfolio/umamahibreeq.html) · [LinkedIn](https://www.linkedin.com/in/umamah-ibreeq-9a2bb63a8/) · [Email](mailto:ibreeq.zafar@gmail.com)
 
 </div>
 
@@ -13,45 +12,38 @@ UBIT, University of Karachi · Karachi, Pakistan
 
 ## About
 
-I’m pursuing a Bachelor of Software Engineering at UBIT, University of Karachi, with an expected graduation in 2028. I enjoy building practical software and understanding the engineering behind it, from data structures and systems programming to web applications.
-
-My portfolio website brings that work together with an interactive visual layer: a dimensional 3D cube in the hero and a slowly rotating 3D globe with orbiting labels for the technologies I’m learning. The motion is built into the site; this README stays lightweight and readable on GitHub.
+I’m a Software Engineering undergraduate at UBIT, University of Karachi, graduating in 2028. I like building practical applications and strengthening the fundamentals behind them: object-oriented programming, data structures, databases, and systems.
 
 ## Selected work
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [ESSYRA](https://github.com/ibreeqzafar/Essyra-Furniture-Store-Project) · [Live site](https://essyra-home.vercel.app/) | Furniture shopping experience with a product catalogue, order management, support, and interior-design agents. | HTML, CSS, JavaScript, Supabase |
-| [Red Vault](https://github.com/ibreeqzafar/Red-Vault-Blood-Bank-System) | Blood-bank system for inventory, donor and patient records, and issuance history. | C++, OOP, linked lists, queues, stacks, BST |
-| [Sudoku Terminal Game](https://github.com/ibreeqzafar/Sudoku-Terminal-Game) | Terminal Sudoku with three difficulty levels, unique-solution puzzles, hints, mistake checks, undo, and a timer. | C++, algorithms |
-| TCP Chatroom | Multi-client chat application built with a server-client model and concurrent socket communication. | Java, TCP sockets, threads |
-| Partial Derivatives Calculator | Console utility for parsing multivariable expressions and computing symbolic partial derivatives. | Python, SymPy |
+### [ESSYRA — Furniture Store](https://github.com/ibreeqzafar/Essyra-Furniture-Store-Project)
+A furniture shopping experience with a product catalogue, order management, customer support, and interior design agents. Built with HTML, CSS, JavaScript, and Supabase. [Live site](https://essyra-home.vercel.app/)
 
-[Explore the portfolio website](https://ibreeqzafar.github.io/Umamah-Ibreeq-Portfolio/umamahibreeq.html) for the project visuals and animated technology showcase.
+### [Red Vault — Blood Bank System](https://github.com/ibreeqzafar/Red-Vault-Blood-Bank-System)
+A C++ system for managing donors, patients, blood inventory, and issue records, applying object-oriented programming and data structures to a real-world workflow.
 
-## Technical toolkit
+### [Sudoku Terminal Game](https://github.com/ibreeqzafar/Sudoku-Terminal-Game)
+A C++ terminal game with three difficulty levels, unique puzzles, hints, mistake checks, undo, and a timer.
 
-**Languages**  
-C · C++ · Java · Python · JavaScript · HTML · CSS
+### More coursework
+Built a multi-client Java TCP chatroom using sockets and threads, and a Python partial-derivatives calculator with SymPy.
 
-**Tools and platforms**  
-Supabase · GitHub · VS Code · Linux (basics)
+## Toolkit
 
-**Engineering foundations**  
-Data Structures and Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Organization and Assembly Language
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,html,css,js,supabase,git,github&theme=dark" alt="C++, Java, Python, HTML, CSS, JavaScript, Supabase, Git, and GitHub" />
+</p>
 
-**Currently exploring**  
-Generative AI · AI agents · Prompt engineering · AI-assisted development
+**Foundations:** Data structures and algorithms · OOP · DBMS · Operating systems · COAL  
+**Currently exploring:** Generative AI · AI agents · Prompt engineering
 
-## Learning and recognition
+## Recognition & learning
 
 - **Top Performer Award** — Generative & Agentic AI Application Developer, Pak Angels Cohort 11 (2026)
-- 5-Day AI Agents: Intensive Vibe Coding Course — Kaggle × Google (2026)
-- AI & Data Science — Saylani (in progress)
-- Google AI Data Analytics — Coursera (in progress)
+- **AI Agents intensive** — Kaggle × Google, 5-day course (2026)
+- **Saylani AI & Data Science** — in progress
+- **Google AI Data Analytics, Coursera** — in progress
 
-## Contact
+## Connect
 
-Open to meaningful opportunities in software engineering, web development, and AI-assisted product development.
-
-[Email](mailto:ibreeq.zafar@gmail.com) · [LinkedIn](https://www.linkedin.com/in/umamah-ibreeq-9a2bb63a8/) · [Portfolio](https://ibreeqzafar.github.io/Umamah-Ibreeq-Portfolio/umamahibreeq.html)
+[Portfolio website](https://ibreeqzafar.github.io/Umamah-Ibreeq-Portfolio/umamahibreeq.html) · [LinkedIn](https://www.linkedin.com/in/umamah-ibreeq-9a2bb63a8/) · [Email](mailto:ibreeq.zafar@gmail.com)
