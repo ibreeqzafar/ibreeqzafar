@@ -1,40 +1,69 @@
-# Umamah Ibreeq Zafar
+<div align="center">
+  <h1>Umamah Ibreeq Zafar</h1>
+  <p><strong>Software Engineering Undergraduate</strong><br>UBIT, University of Karachi · Karachi, Pakistan</p>
+  <p><a href="https://ibreeqzafar.github.io/Umamah-Ibreeq-Portfolio/umamahibreeq.html"><strong>PORTFOLIO</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ibreeqzafar">GITHUB</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/umamah-ibreeq-9a2bb63a8/">LINKEDIN</a> &nbsp;·&nbsp; <a href="mailto:ibreeq.zafar@gmail.com">EMAIL</a></p>
+</div>
 
-**Software Engineering undergraduate · UBIT, University of Karachi · Karachi, Pakistan**
+---
 
-I enjoy understanding how things work, solving problems with strong fundamentals, and turning ideas into useful software. I’m pursuing a Bachelor of Software Engineering (expected 2028) and am open to meaningful opportunities to contribute, collaborate, and grow.
+## Profile
 
-[Portfolio website](https://ibreeqzafar.github.io/Umamah-Ibreeq-Portfolio/umamahibreeq.html) · [GitHub](https://github.com/ibreeqzafar) · [LinkedIn](https://www.linkedin.com/in/umamah-ibreeq-9a2bb63a8/) · [Email](mailto:ibreeq.zafar@gmail.com)
+I’m pursuing a Bachelor of Software Engineering at UBIT, University of Karachi (expected 2028). My coursework and side projects span C++, Java, Python, and web development. I’m especially interested in turning solid engineering fundamentals into useful, well-considered software.
 
 ## Selected work
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [ESSYRA — live](https://essyra-home.vercel.app/) · [source](https://github.com/ibreeqzafar/Essyra-Furniture-Store-Project) | AI-powered furniture e-commerce experience with a product catalogue, order management, support and interior-design agents. DBMS course project. | HTML, CSS, JavaScript, Supabase |
-| [Red Vault](https://github.com/ibreeqzafar/Red-Vault-Blood-Bank-System) | Blood bank inventory, donor and patient records, and issuance history using core data structures. | C++, linked lists, queues, stacks, BST |
-| [Sudoku Terminal Game](https://github.com/ibreeqzafar/Sudoku-Terminal-Game) | A C++ terminal Sudoku game with three difficulty levels, six built-in puzzles with unique solutions, hints, mistake checks, undo, a timer, and a board checker for rows, columns, and 3×3 boxes. | C++, arrays, validation logic |
-| TCP Chatroom | Multi-client chat application with a server-client architecture and concurrent communication. | Java, TCP sockets, threads |
-| Partial Derivatives Calculator | Parses multivariable expressions and evaluates symbolic partial derivatives. | Python, SymPy |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>WEB APPLICATION · DBMS COURSE PROJECT</strong><br>
+      <a href="https://github.com/ibreeqzafar/Essyra-Furniture-Store-Project"><strong>ESSYRA</strong></a> · <a href="https://essyra-home.vercel.app/">Live site</a><br>
+      Furniture e-commerce experience with a product catalogue, order management, support and interior-design agents.<br>
+      <sub>HTML · CSS · JavaScript · Supabase · AI agents</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>SYSTEMS · DATA STRUCTURES</strong><br>
+      <a href="https://github.com/ibreeqzafar/Red-Vault-Blood-Bank-System"><strong>Red Vault</strong></a><br>
+      C++ blood-bank system for inventory, donor and patient records, and issuance history.<br>
+      <sub>C++ · OOP · linked lists · queues · stacks · BST</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>ALGORITHMS · C++</strong><br>
+      <a href="https://github.com/ibreeqzafar/Sudoku-Terminal-Game"><strong>Sudoku Terminal Game</strong></a><br>
+      Playable terminal Sudoku with three difficulty levels, unique-solution puzzles, hints, mistake checks, undo and a timer.
+    </td>
+    <td width="50%" valign="top">
+      <strong>NETWORKING · JAVA</strong><br>
+      <strong>TCP Chatroom</strong><br>
+      Multi-client chat application using a server-client architecture, TCP sockets and threads.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>PYTHON · SYMBOLIC MATHEMATICS</strong><br>
+      <strong>Partial Derivatives Calculator</strong><br>
+      Console tool that parses multivariable expressions and evaluates symbolic partial derivatives with SymPy.
+    </td>
+  </tr>
+</table>
 
-## Toolkit
+## Technical toolkit
 
-C · C++ · Java · Python · HTML · CSS · JavaScript · Supabase · GitHub · VS Code · Linux (basics)
+**Languages:** C · C++ · Java · Python · JavaScript · HTML · CSS  
+**Tools:** Supabase · GitHub · VS Code · Linux (basics)  
+**Foundations:** Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Organization & Assembly Language  
+**Currently exploring:** Generative AI · AI agents · Prompt engineering · AI-assisted development
 
-**Foundations:** Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Organization & Assembly Language
-
-**Exploring:** Generative AI · AI agents · Prompt engineering · AI-assisted development
-
-## Learning & recognition
+## Learning and recognition
 
 - **Top Performer Award** — Generative & Agentic AI Application Developer, Pak Angels Cohort 11 (2026)
 - 5-Day AI Agents: Intensive Vibe Coding Course — Kaggle × Google (2026)
 - AI & Data Science — Saylani (in progress)
 - Google AI Data Analytics — Coursera (in progress)
 
-## Let’s connect
+## Contact
 
-I’m open to opportunities in software engineering, web development, and AI-assisted product development.
+Open to meaningful opportunities in software engineering, web development, and AI-assisted product development.
 
-- [Email](mailto:ibreeq.zafar@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/umamah-ibreeq-9a2bb63a8/)
-- [Portfolio](https://ibreeqzafar.github.io/Umamah-Ibreeq-Portfolio/umamahibreeq.html)
+[Email](mailto:ibreeq.zafar@gmail.com) · [LinkedIn](https://www.linkedin.com/in/umamah-ibreeq-9a2bb63a8/) · [Portfolio](https://ibreeqzafar.github.io/Umamah-Ibreeq-Portfolio/umamahibreeq.html)
