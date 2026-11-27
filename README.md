@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile-tech-orbit-v2.gif" alt="Animated 3D orbiting technology banner for Umamah Ibreeq Zafar" width="100%">
+<img src="profile-tech-orbit-v3.gif" alt="Animated 3D technology orbit with high contrast profile text" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=16&duration=2800&pause=850&color=57EADD&center=true&vCenter=true&width=820&height=44&lines=Software+Engineering+Undergraduate;Building+useful+software+with+strong+fundamentals;C%2B%2B+%7C+Java+%7C+Python+%7C+Web+%7C+AI" alt="Animated typing line showing software engineering, practical software, C++, Java, Python, web, and AI">
 
