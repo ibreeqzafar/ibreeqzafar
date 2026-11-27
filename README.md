@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile-tech-orbit-v4.gif" alt="Animated tech stack bubbles orbiting a 3D technology globe with high-contrast profile text" width="100%">
+<img src="profile-tech-orbit-v5.gif" alt="Animated tech stack bubbles orbiting a 3D technology globe with high-contrast profile text" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=16&duration=2800&pause=850&color=57EADD&center=true&vCenter=true&width=820&height=44&lines=Software+Engineering+Undergraduate;Building+useful+software+with+strong+fundamentals;C%2B%2B+%7C+Java+%7C+Python+%7C+Web+%7C+AI" alt="Animated typing line showing software engineering, practical software, C++, Java, Python, web, and AI">
 
